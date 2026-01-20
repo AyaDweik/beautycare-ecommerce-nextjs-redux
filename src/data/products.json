@@ -1,0 +1,58 @@
+[
+  
+  {
+    "id": "1",
+    "category": "Vivmana",
+    "name": "حجر الجواشا الوردي",
+    "rate": 5,
+    "price": 89.90 ,
+    "brand": "Vivmana",
+    "code": "gush-00001",
+    "point": 1 ,
+    "quantity": 100,
+    "dimensions":"10.7 x 7.9 x 2.3 cm",
+    "weight" : "0.1 kg",
+    "dlvCode" : "bb1-00001",
+    "thumbImage": [
+      "/assets/images/product/om7.jpg",
+      "/assets/images/product/om4.jpg"
+    ],
+    "images": [
+      "/assets/images/product/3.jpg",
+      "/assets/images/product/3.jpg",
+      "/assets/images/product/om7.jpg"
+      
+    ],
+    "description": "",
+    "slug": "guasha-skincare-guashafacial-pink-2"
+  },
+  {
+    "id": "2",
+    "category": "Vivmana",
+    "name": " حجر الجواشا الأبيض",
+    "rate": 8,
+    "price": 89.90,
+    "brand": "Vivmana",
+    "code": "gush-00002",
+    "point": 1,
+    "quantity": 100,
+    "dimensions":"10.7 x 7.9 x 2.3 cm",
+    "weight" : "0.1 kg",
+    "dlvCode" : "bb2-00002",
+   
+    "thumbImage": [
+      "/assets/images/product/om6.jpg",
+      "/assets/images/product/om5.jpg"
+    ],
+    "images": [
+      "/assets/images/product/om5.jpg",
+      "/assets/images/product/om6.jpg",
+      "/assets/images/product/om5.jpg"
+     
+    ],
+    "description": "",
+    "slug": "guasha-skincare-guashafacial-white-3"
+  }
+  
+  
+]

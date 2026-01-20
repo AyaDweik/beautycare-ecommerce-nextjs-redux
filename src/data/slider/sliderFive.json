@@ -1,0 +1,17 @@
+{
+  "title": " الجواشا - أداة لتدليك و شد البشرة",
+  "subTitle": "لبشرة نضرة ، يافعة وخالية من التجاعيد",
+  "description": "أعيدي النضارة و الحياة لبشرتك في البيت دون استخدام مواد كيميائية ‏تضر البشرة ‏والحصول على جلسات ‏باهظة الثمن خارج المنزل  .",
+  "image": "/assets/images/slider/SliderFive/4.jpg",
+  "btn": {
+    "content": "ما هي الجواشا؟",
+    "color": "dark"
+  },
+ 
+  "animationClass": {
+    "title": "slider-one-title",
+    "description": "slider-one-description",
+    "subtitle": "slider-one-subtitle",
+    "button": "slider-one-button"
+  }
+}

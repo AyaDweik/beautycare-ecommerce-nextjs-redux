@@ -1,0 +1,18 @@
+{
+  "hosting": {
+    "public": "out",
+    "rewrites":
+     [
+      {
+        "source": "!{/bower_components,/src}/**",
+        "destination": "/index.html"
+      }
+    ],
+
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
